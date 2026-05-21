@@ -90,5 +90,5 @@ Course: **COMP9001 — Introduction to Programming** (University of Sydney)
 
 Advanced topics demonstrated:
 
-- More Flow Control — `if / elif / else`, loops, and structured program logic (Week 8)
-- Recursion — used to demonstrate recursive data structure operations, such as tree traversal or recursive searching logic (Week 11)
+- More Flow Control – used `break`, `continue`, and `return` to manage program flow, stop loops, skip unnecessary checks, and exit functions early when needed (Week 8).
+- Recursion – used to demonstrate recursive data structure operations, such as tree traversal and recursive searching logic (Week 11).
