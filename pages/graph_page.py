@@ -17,6 +17,7 @@ class GraphPage:
         self.title_font = pygame.font.SysFont("arial", 46, bold=True)
         self.text_font = pygame.font.SysFont("arial", 28)
         self.small_font = pygame.font.SysFont("arial", 22)
+        self.info_font = pygame.font.SysFont("arial", 20)
 
         self.graph = Graph(max_nodes=6)
 
@@ -129,16 +130,16 @@ class GraphPage:
         screen.blit(hint, (40, 115))
 
     def draw_graph_area(self, screen):
-        panel_rect = pygame.Rect(50, 160, 630, 360)
+        panel_rect = pygame.Rect(50, 160, 630, 325)
         pygame.draw.rect(screen, PANEL, panel_rect, border_radius=16)
 
         positions = {
             "A": (365, 230),
-            "B": (230, 330),
-            "C": (500, 330),
-            "D": (180, 445),
-            "E": (550, 445),
-            "F": (365, 445),
+            "B": (230, 320),
+            "C": (500, 320),
+            "D": (180, 415),
+            "E": (550, 415),
+            "F": (365, 415),
         }
 
         nodes = self.graph.get_nodes()
@@ -182,7 +183,7 @@ class GraphPage:
         adjacency_list = self.graph.get_adjacency_list()
 
         x = 80
-        y = 535
+        y = 495
 
         label = self.small_font.render("Adjacency List:", True, YELLOW)
         screen.blit(label, (x, y))
@@ -227,13 +228,13 @@ class GraphPage:
         ]
 
         x = 80
-        y = 580
+        y = 550
         max_width = 850
-        line_height = 20
+        line_height = 19
 
-        title_surface = self.small_font.render(title, True, YELLOW)
+        title_surface = self.info_font.render(title, True, YELLOW)
         screen.blit(title_surface, (x, y))
-        y += 23
+        y += 22
 
         for line in lines:
             y = self.draw_wrapped_text(
@@ -242,11 +243,11 @@ class GraphPage:
                 x,
                 y,
                 max_width,
-                self.small_font,
+                self.info_font,
                 WHITE,
                 line_height
             )
-            y += 1
+            y += 1   
 
     def draw_wrapped_text(self, screen, text, x, y, max_width, font, color, line_height):
         words = text.split(" ")
