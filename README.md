@@ -83,3 +83,12 @@ This project does not use:
 This project does use:
 - An external library: pygame-ce / pygame
 - GUI rendering
+
+- ## Built With
+
+Course: **COMP9001 — Introduction to Programming** (University of Sydney)
+
+Advanced topics demonstrated:
+
+- More Flow Control — `if / elif / else`, loops, and structured program logic (Week 8)
+- Recursion — used to demonstrate recursive data structure operations, such as tree traversal or recursive searching logic (Week 11)
