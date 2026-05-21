@@ -1,0 +1,18 @@
+# settings.py
+
+SCREEN_WIDTH = 1000
+SCREEN_HEIGHT = 650
+FPS = 60
+
+# Colors
+WHITE = (255, 255, 255)
+BLACK = (20, 20, 20)
+DARK_BG = (28, 34, 48)
+PANEL = (42, 50, 68)
+
+BLUE = (80, 150, 255)
+LIGHT_BLUE = (130, 190, 255)
+GREEN = (90, 200, 120)
+YELLOW = (240, 200, 80)
+RED = (220, 90, 90)
+GRAY = (170, 170, 170)
